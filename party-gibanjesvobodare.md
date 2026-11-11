@@ -10,27 +10,28 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 23.9% | 21.7–26.2% | 21.1–26.8% | 20.6–27.4% | 19.6–28.5% |
+| N/A | [Poll Average](average.html) | 23.6% | 21.5–25.8% | 20.9–26.5% | 20.4–27.0% | 19.4–28.1% |
+| [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 24.1% | 22.2–26.3% | 21.6–26.9% | 21.1–27.4% | 20.2–28.4% |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 23.0% | 21.0–25.1% | 20.5–25.7% | 20.0–26.3% | 19.1–27.3% |
-| [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo | 24.6% | 22.6–26.7% | 22.1–27.3% | 21.6–27.8% | 20.7–28.9% |
-| [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV | 26.0% | 23.7–28.5% | 23.1–29.2% | 22.5–29.8% | 21.5–31.0% |
-| [1–18 September 2026](2026-09-18-IJEK.html) | IJEK <br> Utrip Družbe | 24.0% | 21.9–26.2% | 21.3–26.8% | 20.8–27.4% | 19.9–28.5% |
-| [14–16 September 2026](2026-09-16-Ninamedia.html) | Ninamedia <br> Dnevnik | 24.9% | 22.8–27.0% | 22.3–27.7% | 21.8–28.2% | 20.9–29.3% |
-| [7–10 September 2026](2026-09-10-Mediana.html) | Mediana <br> Delo | 24.1% | 22.2–26.3% | 21.6–26.9% | 21.1–27.4% | 20.2–28.4% |
-| [17–20 August 2026](2026-08-20-Mediana.html) | Mediana <br> POP | 27.3% | 25.0–29.8% | 24.4–30.5% | 23.8–31.1% | 22.8–32.3% |
-| [10–12 August 2026](2026-08-12-Ninamedia.html) | Ninamedia <br> Dnevnik | 26.4% | 24.4–28.7% | 23.8–29.3% | 23.3–29.8% | 22.3–30.9% |
+| [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo | 24.6% | N/A | N/A | N/A | N/A |
+| [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV | 26.0% | N/A | N/A | N/A | N/A |
+| [1–18 September 2026](2026-09-18-IJEK.html) | IJEK <br> Utrip Družbe | 24.0% | N/A | N/A | N/A | N/A |
+| [14–16 September 2026](2026-09-16-Ninamedia.html) | Ninamedia <br> Dnevnik | 24.9% | N/A | N/A | N/A | N/A |
+| [7–10 September 2026](2026-09-10-Mediana.html) | Mediana <br> Delo | 24.1% | N/A | N/A | N/A | N/A |
+| [17–20 August 2026](2026-08-20-Mediana.html) | Mediana <br> POP | 27.3% | N/A | N/A | N/A | N/A |
+| [10–12 August 2026](2026-08-12-Ninamedia.html) | Ninamedia <br> Dnevnik | 26.4% | N/A | N/A | N/A | N/A |
 | [3–6 August 2026](2026-08-06-Mediana.html) | Mediana <br> Delo | 25.8% | N/A | N/A | N/A | N/A |
-| [20–23 July 2026](2026-07-23-Mediana.html) | Mediana <br> POP | 26.1% | 23.8–28.5% | 23.2–29.1% | 22.7–29.7% | 21.7–30.9% |
-| [13–15 July 2026](2026-07-15-Ninamedia.html) | Ninamedia <br> Dnevnik | 24.7% | 22.6–27.1% | 21.9–27.7% | 21.4–28.3% | 20.4–29.5% |
+| [20–23 July 2026](2026-07-23-Mediana.html) | Mediana <br> POP | 26.1% | N/A | N/A | N/A | N/A |
+| [13–15 July 2026](2026-07-15-Ninamedia.html) | Ninamedia <br> Dnevnik | 24.7% | N/A | N/A | N/A | N/A |
 | [6–9 July 2026](2026-07-09-Mediana.html) | Mediana <br> Delo | 25.9% | N/A | N/A | N/A | N/A |
 | [22–24 June 2026](2026-06-24-Mediana.html) | Mediana <br> POP | 27.6% | N/A | N/A | N/A | N/A |
-| [8–19 June 2026](2026-06-19-IJEK.html) | IJEK <br> Utrip Družbe | 24.3% | 22.1–26.8% | 21.4–27.5% | 20.9–28.1% | 19.8–29.3% |
+| [8–19 June 2026](2026-06-19-IJEK.html) | IJEK <br> Utrip Družbe | 24.3% | N/A | N/A | N/A | N/A |
 | [8–11 June 2026](2026-06-11-Mediana.html) | Mediana <br> Delo | 26.7% | N/A | N/A | N/A | N/A |
 | [8–10 June 2026](2026-06-10-Ninamedia.html) | Ninamedia <br> Dnevnik | 26.6% | N/A | N/A | N/A | N/A |
 | [18–21 May 2026](2026-05-21-Mediana.html) | Mediana <br> POP | 26.5% | N/A | N/A | N/A | N/A |
 | [4–20 May 2026](2026-05-20-IJEK.html) | IJEK <br> Utrip Družbe | 24.4% | N/A | N/A | N/A | N/A |
 | [11–13 May 2026](2026-05-13-Ninamedia.html) | Ninamedia <br> Dnevnik | 28.9% | N/A | N/A | N/A | N/A |
-| [8–12 May 2026](2026-05-12-Valicon.html) | Valicon <br> Siol | 25.3% | 23.9–26.9% | 23.4–27.3% | 23.1–27.7% | 22.4–28.4% |
+| [8–12 May 2026](2026-05-12-Valicon.html) | Valicon <br> Siol | 25.3% | N/A | N/A | N/A | N/A |
 | [5–7 May 2026](2026-05-07-Mediana.html) | Mediana <br> Delo | 29.7% | N/A | N/A | N/A | N/A |
 | [21–23 April 2026](2026-04-23-Mediana.html) | Mediana <br> POP | 27.9% | N/A | N/A | N/A | N/A |
 | [13–15 April 2026](2026-04-15-Ninamedia.html) | Ninamedia <br> Dnevnik | 29.3% | N/A | N/A | N/A | N/A |
@@ -180,19 +181,18 @@ The following table shows the probability mass function per percentage block of 
 | 15.5–16.5% | 0% | 100% |  |
 | 16.5–17.5% | 0% | 100% |  |
 | 17.5–18.5% | 0.1% | 100% |  |
-| 18.5–19.5% | 0.4% | 99.9% |  |
-| 19.5–20.5% | 2% | 99.5% |  |
-| 20.5–21.5% | 6% | 98% |  |
-| 21.5–22.5% | 13% | 91% |  |
-| 22.5–23.5% | 20% | 78% |  |
-| 23.5–24.5% | 22% | 58% | Median |
-| 24.5–25.5% | 18% | 36% |  |
-| 25.5–26.5% | 11% | 18% |  |
-| 26.5–27.5% | 5% | 7% |  |
-| 27.5–28.5% | 2% | 2% |  |
-| 28.5–29.5% | 0.4% | 0.5% |  |
-| 29.5–30.5% | 0.1% | 0.1% |  |
-| 30.5–31.5% | 0% | 0% |  |
+| 18.5–19.5% | 0.5% | 99.9% |  |
+| 19.5–20.5% | 2% | 99.4% |  |
+| 20.5–21.5% | 8% | 97% |  |
+| 21.5–22.5% | 16% | 89% |  |
+| 22.5–23.5% | 22% | 74% |  |
+| 23.5–24.5% | 22% | 52% | Median |
+| 24.5–25.5% | 16% | 29% |  |
+| 25.5–26.5% | 9% | 13% |  |
+| 26.5–27.5% | 3% | 4% |  |
+| 27.5–28.5% | 0.9% | 1.2% |  |
+| 28.5–29.5% | 0.2% | 0.2% |  |
+| 29.5–30.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -203,27 +203,28 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3 | 3 | 2–4 | 2–4 | 2–4 |
+| N/A | [Poll Average](average.html) | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
+| [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 3 | 3 | 3 | 3 | 3–4 |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
-| [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| [1–18 September 2026](2026-09-18-IJEK.html) | IJEK <br> Utrip Družbe | 3 | 3–4 | 3–4 | 2–4 | 2–4 |
-| [14–16 September 2026](2026-09-16-Ninamedia.html) | Ninamedia <br> Dnevnik | 3 | 3 | 2–4 | 2–4 | 2–4 |
-| [7–10 September 2026](2026-09-10-Mediana.html) | Mediana <br> Delo | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| [17–20 August 2026](2026-08-20-Mediana.html) | Mediana <br> POP | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| [10–12 August 2026](2026-08-12-Ninamedia.html) | Ninamedia <br> Dnevnik | 4 | 4 | 3–4 | 3–4 | 3–4 |
+| [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
+| [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV |  |  |  |  |  |
+| [1–18 September 2026](2026-09-18-IJEK.html) | IJEK <br> Utrip Družbe |  |  |  |  |  |
+| [14–16 September 2026](2026-09-16-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
+| [7–10 September 2026](2026-09-10-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
+| [17–20 August 2026](2026-08-20-Mediana.html) | Mediana <br> POP |  |  |  |  |  |
+| [10–12 August 2026](2026-08-12-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
 | [3–6 August 2026](2026-08-06-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
-| [20–23 July 2026](2026-07-23-Mediana.html) | Mediana <br> POP | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| [13–15 July 2026](2026-07-15-Ninamedia.html) | Ninamedia <br> Dnevnik | 3 | 3 | 3 | 3 | 2–4 |
+| [20–23 July 2026](2026-07-23-Mediana.html) | Mediana <br> POP |  |  |  |  |  |
+| [13–15 July 2026](2026-07-15-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
 | [6–9 July 2026](2026-07-09-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [22–24 June 2026](2026-06-24-Mediana.html) | Mediana <br> POP |  |  |  |  |  |
-| [8–19 June 2026](2026-06-19-IJEK.html) | IJEK <br> Utrip Družbe | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
+| [8–19 June 2026](2026-06-19-IJEK.html) | IJEK <br> Utrip Družbe |  |  |  |  |  |
 | [8–11 June 2026](2026-06-11-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [8–10 June 2026](2026-06-10-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
 | [18–21 May 2026](2026-05-21-Mediana.html) | Mediana <br> POP |  |  |  |  |  |
 | [4–20 May 2026](2026-05-20-IJEK.html) | IJEK <br> Utrip Družbe |  |  |  |  |  |
 | [11–13 May 2026](2026-05-13-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
-| [8–12 May 2026](2026-05-12-Valicon.html) | Valicon <br> Siol | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
+| [8–12 May 2026](2026-05-12-Valicon.html) | Valicon <br> Siol |  |  |  |  |  |
 | [5–7 May 2026](2026-05-07-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [21–23 April 2026](2026-04-23-Mediana.html) | Mediana <br> POP |  |  |  |  |  |
 | [13–15 April 2026](2026-04-15-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
@@ -358,9 +359,9 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 10% | 100% |  |
-| 3 | 82% | 90% | Median |
-| 4 | 9% | 9% |  |
+| 2 | 14% | 100% |  |
+| 3 | 85% | 86% | Median |
+| 4 | 1.0% | 1.0% |  |
 | 5 | 0% | 0% | Majority |
 
 
