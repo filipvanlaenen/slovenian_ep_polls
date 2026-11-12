@@ -201,8 +201,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
-| [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 3 | 3 | 3 | 3–4 | 2–4 |
+| N/A | [Poll Average](average.html) | 3 | 2–3 | 2–3 | 2–4 | 2–4 |
+| [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 3 | 3 | 3–4 | 3–4 | 2–4 |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV |  |  |  |  |  |
@@ -358,8 +358,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 34% | 100% |  |
-| 3 | 65% | 66% | Median |
-| 4 | 2% | 2% |  |
+| 3 | 62% | 66% | Median |
+| 4 | 4% | 4% |  |
 | 5 | 0% | 0% | Majority |
 
 
