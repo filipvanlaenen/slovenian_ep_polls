@@ -8,7 +8,7 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/slovenian_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Thu, 12 Nov 2026 11:49:21 +0100</pubDate>
+    <pubDate>Thu, 12 Nov 2026 20:43:00 +0100</pubDate>
     <item>
       <title>Opinion Poll by Mediana for Delo, 19–22 October 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/slovenian_ep_polls/2026-10-22-Mediana.html#seats</link>
@@ -46,8 +46,8 @@
       <enclosure url="https://filipvanlaenen.github.io/slovenian_ep_polls/2026-10-14-Ninamedia-seats.png"
         length="394252"
         type="image/png"/>
-      <pubDate>Wed, 11 Nov 2026 19:28:12 +0100</pubDate>
-      <dc:date>2026-11-11T19:28:12.357739+01:00</dc:date>
+      <pubDate>Thu, 12 Nov 2026 16:44:51 +0100</pubDate>
+      <dc:date>2026-11-12T16:44:51.675613+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Ninamedia for Dnevnik, 12–14 October 2026 – Seat Projections for a Selection of Coalitions</title>
@@ -56,8 +56,8 @@
       <enclosure url="https://filipvanlaenen.github.io/slovenian_ep_polls/2026-10-14-Ninamedia-coalitions-seats.png"
         length="245408"
         type="image/png"/>
-      <pubDate>Wed, 11 Nov 2026 19:28:12 +0100</pubDate>
-      <dc:date>2026-11-11T19:28:12.357739+01:00</dc:date>
+      <pubDate>Thu, 12 Nov 2026 16:44:51 +0100</pubDate>
+      <dc:date>2026-11-12T16:44:51.675613+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Ninamedia for Dnevnik, 12–14 October 2026 – Voting Intentions</title>
@@ -66,9 +66,39 @@
       <enclosure url="https://filipvanlaenen.github.io/slovenian_ep_polls/2026-10-14-Ninamedia.png"
         length="524341"
         type="image/png"/>
-      <pubDate>Wed, 11 Nov 2026 19:28:12 +0100</pubDate>
-      <dc:date>2026-11-11T19:28:12.357739+01:00</dc:date>
+      <pubDate>Thu, 12 Nov 2026 16:44:51 +0100</pubDate>
+      <dc:date>2026-11-12T16:44:51.675613+01:00</dc:date>
     </item>
-    <dc:date>2026-11-12T11:49:21.398734+01:00</dc:date>
+    <item>
+      <title>Opinion Poll by IJEK for Utrip Družbe, 1–18 September 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/slovenian_ep_polls/2026-09-18-IJEK.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Demokrati (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Nova Slovenija–Krščanski demokrati (EPP): 0–1 seats&lt;/li&gt;&lt;li&gt;Slovenska nacionalna stranka (PfE): 0 seats&lt;/li&gt;&lt;li&gt;Prerod – Stranka Vladimirja Prebiliča (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Gibanje Svoboda (RE): 2–4 seats&lt;/li&gt;&lt;li&gt;Slovenska demokratska stranka (NI): 0–1 seats&lt;/li&gt;&lt;li&gt;Levica (GUE/NGL): 0–1 seats&lt;/li&gt;&lt;li&gt;Piratska stranka Slovenije (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Slovenska demokratska stranka (EPP): 2–4 seats&lt;/li&gt;&lt;li&gt;Socialni demokrati (S&amp;amp;D): 1 seats&lt;/li&gt;&lt;li&gt;Slovenska ljudska stranka (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Resni.ca (ESN): 0 seats&lt;/li&gt;&lt;li&gt;FOKUS – za Slovenijo s ciljem (*): 0 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/slovenian_ep_polls/2026-09-18-IJEK-seats.png"
+        length="371565"
+        type="image/png"/>
+      <pubDate>Thu, 12 Nov 2026 20:43:00 +0100</pubDate>
+      <dc:date>2026-11-12T20:43:00.738832+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by IJEK for Utrip Družbe, 1–18 September 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/slovenian_ep_polls/2026-09-18-IJEK.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/slovenian_ep_polls/2026-09-18-IJEK-coalitions-seats.png"
+        length="313844"
+        type="image/png"/>
+      <pubDate>Thu, 12 Nov 2026 20:43:00 +0100</pubDate>
+      <dc:date>2026-11-12T20:43:00.738832+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by IJEK for Utrip Družbe, 1–18 September 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/slovenian_ep_polls/2026-09-18-IJEK.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Demokrati (EPP): 3.3–6.6%&lt;/li&gt;&lt;li&gt;Nova Slovenija–Krščanski demokrati (EPP): 4.1–7.7%&lt;/li&gt;&lt;li&gt;Slovenska nacionalna stranka (PfE): 1.9–4.6%&lt;/li&gt;&lt;li&gt;Prerod – Stranka Vladimirja Prebiliča (Greens/EFA): 2.4–5.3%&lt;/li&gt;&lt;li&gt;Gibanje Svoboda (RE): 20.8–27.4%&lt;/li&gt;&lt;li&gt;Slovenska demokratska stranka (NI): 4.7–8.6%&lt;/li&gt;&lt;li&gt;Levica (GUE/NGL): 6.8–11.2%&lt;/li&gt;&lt;li&gt;Piratska stranka Slovenije (Greens/EFA): 2.3–5.1%&lt;/li&gt;&lt;li&gt;Slovenska demokratska stranka (EPP): 18.6–25.0%&lt;/li&gt;&lt;li&gt;Socialni demokrati (S&amp;amp;D): 7.5–12.0%&lt;/li&gt;&lt;li&gt;Slovenska ljudska stranka (EPP): 1.2–3.4%&lt;/li&gt;&lt;li&gt;Resni.ca (ESN): 2.7–5.7%&lt;/li&gt;&lt;li&gt;FOKUS – za Slovenijo s ciljem (*): 0.5–2.2%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/slovenian_ep_polls/2026-09-18-IJEK.png"
+        length="435122"
+        type="image/png"/>
+      <pubDate>Thu, 12 Nov 2026 20:43:00 +0100</pubDate>
+      <dc:date>2026-11-12T20:43:00.738832+01:00</dc:date>
+    </item>
+    <dc:date>2026-11-12T20:43:00.738832+01:00</dc:date>
   </channel>
 </rss>
