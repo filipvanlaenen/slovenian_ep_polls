@@ -10,8 +10,12 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 2.7% | 1.8–4.1% | 1.6–4.5% | 1.4–4.8% | 1.2–5.5% |
+| N/A | [Poll Average](average.html) | 2.4% | 1.5–3.9% | 1.3–4.3% | 1.2–4.6% | 0.9–5.2% |
+| [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 2.1% | 1.5–3.0% | 1.3–3.3% | 1.2–3.6% | 1.0–4.1% |
+| [16–18 November 2026](2026-11-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 3.4% | 2.7–4.5% | 2.5–4.8% | 2.3–5.1% | 2.0–5.6% |
+| [5–8 November 2026](2026-11-08-Mediana.html) | Mediana <br> Delo | 3.6% | N/A | N/A | N/A | N/A |
 | [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 2.1% | 1.6–3.0% | 1.4–3.2% | 1.3–3.4% | 1.1–3.9% |
+| [1–16 October 2026](2026-10-16-IJEK.html) | IJEK <br> Utrip Družbe | 1.8% | 1.3–2.8% | 1.1–3.0% | 1.0–3.3% | 0.8–3.8% |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 2.4% | 1.8–3.4% | 1.7–3.6% | 1.5–3.9% | 1.3–4.4% |
 | [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo | 2.2% | N/A | N/A | N/A | N/A |
 | [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV | 1.4% | N/A | N/A | N/A | N/A |
@@ -163,12 +167,12 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 4% | 100% |  |
-| 1.5–2.5% | 39% | 96% |  |
-| 2.5–3.5% | 35% | 57% | Median |
-| 3.5–4.5% | 17% | 21% |  |
-| 4.5–5.5% | 4% | 5% |  |
-| 5.5–6.5% | 0.4% | 0.5% |  |
+| 0.5–1.5% | 12% | 100% |  |
+| 1.5–2.5% | 41% | 88% | Median |
+| 2.5–3.5% | 29% | 46% |  |
+| 3.5–4.5% | 14% | 17% |  |
+| 4.5–5.5% | 3% | 3% |  |
+| 5.5–6.5% | 0.2% | 0.2% |  |
 | 6.5–7.5% | 0% | 0% |  |
 
 
@@ -181,7 +185,11 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 0 | 0 | 0 | 0 | 0 |
+| [16–18 November 2026](2026-11-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 0 | 0 | 0 | 0 | 0 |
+| [5–8 November 2026](2026-11-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 0 | 0 | 0 | 0 | 0 |
+| [1–16 October 2026](2026-10-16-IJEK.html) | IJEK <br> Utrip Družbe | 0 | 0 | 0 | 0 | 0 |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 0 | 0 | 0 | 0 | 0 |
 | [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV |  |  |  |  |  |

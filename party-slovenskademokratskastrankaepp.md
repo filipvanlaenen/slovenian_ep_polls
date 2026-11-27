@@ -10,8 +10,12 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 21.6% | 19.5–23.7% | 19.0–24.3% | 18.5–24.9% | 17.6–25.9% |
+| N/A | [Poll Average](average.html) | 21.9% | 19.6–24.1% | 19.0–24.8% | 18.4–25.4% | 17.4–26.5% |
+| [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 22.2% | 20.1–24.5% | 19.5–25.2% | 19.0–25.8% | 18.0–26.9% |
+| [16–18 November 2026](2026-11-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 22.1% | 20.2–24.2% | 19.7–24.9% | 19.2–25.4% | 18.3–26.4% |
+| [5–8 November 2026](2026-11-08-Mediana.html) | Mediana <br> Delo | 22.2% | N/A | N/A | N/A | N/A |
 | [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 20.9% | 19.1–23.0% | 18.5–23.5% | 18.1–24.1% | 17.2–25.1% |
+| [1–16 October 2026](2026-10-16-IJEK.html) | IJEK <br> Utrip Družbe | 21.0% | 18.9–23.4% | 18.3–24.0% | 17.8–24.6% | 16.9–25.8% |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 22.0% | 20.1–24.1% | 19.5–24.7% | 19.1–25.2% | 18.2–26.3% |
 | [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo | 20.9% | N/A | N/A | N/A | N/A |
 | [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV | 23.5% | N/A | N/A | N/A | N/A |
@@ -178,19 +182,20 @@ The following table shows the probability mass function per percentage block of 
 | 12.5–13.5% | 0% | 100% |  |
 | 13.5–14.5% | 0% | 100% |  |
 | 14.5–15.5% | 0% | 100% |  |
-| 15.5–16.5% | 0% | 100% |  |
-| 16.5–17.5% | 0.4% | 100% |  |
-| 17.5–18.5% | 2% | 99.5% |  |
-| 18.5–19.5% | 8% | 97% |  |
-| 19.5–20.5% | 16% | 90% |  |
-| 20.5–21.5% | 23% | 74% |  |
-| 21.5–22.5% | 23% | 50% | Median |
-| 22.5–23.5% | 16% | 27% |  |
-| 23.5–24.5% | 8% | 12% |  |
-| 24.5–25.5% | 3% | 4% |  |
-| 25.5–26.5% | 0.8% | 0.9% |  |
-| 26.5–27.5% | 0.2% | 0.2% |  |
-| 27.5–28.5% | 0% | 0% |  |
+| 15.5–16.5% | 0.1% | 100% |  |
+| 16.5–17.5% | 0.5% | 99.9% |  |
+| 17.5–18.5% | 2% | 99.4% |  |
+| 18.5–19.5% | 6% | 97% |  |
+| 19.5–20.5% | 13% | 91% |  |
+| 20.5–21.5% | 20% | 78% |  |
+| 21.5–22.5% | 22% | 57% | Median |
+| 22.5–23.5% | 18% | 35% |  |
+| 23.5–24.5% | 11% | 17% |  |
+| 24.5–25.5% | 5% | 6% |  |
+| 25.5–26.5% | 2% | 2% |  |
+| 26.5–27.5% | 0.4% | 0.5% |  |
+| 27.5–28.5% | 0.1% | 0.1% |  |
+| 28.5–29.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -202,7 +207,11 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 2–3 | 2–4 | 2–4 | 2–4 |
+| [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
+| [16–18 November 2026](2026-11-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 2 | 2 | 2 | 2 | 2 |
+| [5–8 November 2026](2026-11-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [19–22 October 2026](2026-10-22-Mediana.html) | Mediana <br> Delo | 3 | 3 | 3–4 | 3–4 | 2–4 |
+| [1–16 October 2026](2026-10-16-IJEK.html) | IJEK <br> Utrip Družbe | 3 | 3 | 2–4 | 2–4 | 2–4 |
 | [12–14 October 2026](2026-10-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 2 | 2–3 | 2–3 | 2–3 | 2–4 |
 | [5–8 October 2026](2026-10-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [21–24 September 2026](2026-09-24-Mediana.html) | Mediana <br> POP TV |  |  |  |  |  |
@@ -357,9 +366,9 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 27% | 100% |  |
-| 3 | 68% | 73% | Median |
-| 4 | 5% | 5% |  |
+| 2 | 43% | 100% |  |
+| 3 | 51% | 57% | Median |
+| 4 | 7% | 7% |  |
 | 5 | 0% | 0% | Majority |
 
 
