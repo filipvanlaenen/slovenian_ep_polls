@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 2.5% | 1.5–4.5% | 1.3–5.0% | 1.2–5.4% | 1.0–6.2% |
+| N/A | [Poll Average](average.html) | 2.3% | 1.5–3.5% | 1.3–3.9% | 1.2–4.2% | 1.0–4.9% |
+| [1–20 November 2026](2026-11-20-IJEK.html) | IJEK <br> Utrip Družbe | 2.9% | 2.2–4.1% | 2.0–4.4% | 1.8–4.6% | 1.5–5.2% |
 | [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 2.1% | 1.5–3.0% | 1.3–3.3% | 1.2–3.6% | 1.0–4.1% |
 | [16–18 November 2026](2026-11-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 1.9% | 1.3–2.7% | 1.2–2.9% | 1.1–3.2% | 0.9–3.6% |
 | [5–8 November 2026](2026-11-08-Mediana.html) | Mediana <br> Delo | 3.4% | N/A | N/A | N/A | N/A |
@@ -139,24 +140,25 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [21–23 January 2025](2025-01-23-Mediana.html) | Mediana <br> POP TV | 4.1% | N/A | N/A | N/A | N/A |
 | [13–15 January 2025](2025-01-15-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
 | [6–9 January 2025](2025-01-09-Mediana.html) | Mediana <br> Delo | 1.9% | N/A | N/A | N/A | N/A |
-| [16–19 December 2024](2024-12-19-Mediana.html) | Mediana <br> POP TV | 2.2% | N/A | N/A | N/A | N/A |
+| [16–19 December 2024](2024-12-19-Mediana.html) | Mediana <br> POP TV | 2.1% | N/A | N/A | N/A | N/A |
 | [9–11 December 2024](2024-12-11-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
 | [2–5 December 2024](2024-12-05-Mediana.html) | Mediana <br> Delo | 3.0% | N/A | N/A | N/A | N/A |
-| [18–21 November 2024](2024-11-21-Mediana.html) | Mediana <br> POP TV | 3.7% | N/A | N/A | N/A | N/A |
+| [18–21 November 2024](2024-11-21-Mediana.html) | Mediana <br> POP TV | 3.6% | N/A | N/A | N/A | N/A |
 | [11–13 November 2024](2024-11-13-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
 | [4–7 November 2024](2024-11-07-Mediana.html) | Mediana <br> Delo | 1.8% | N/A | N/A | N/A | N/A |
-| [21–24 October 2024](2024-10-24-Mediana.html) | Mediana <br> POP TV | 0.0% | N/A | N/A | N/A | N/A |
+| [21–24 October 2024](2024-10-24-Mediana.html) | Mediana <br> POP TV | 2.9% | N/A | N/A | N/A | N/A |
 | [14–16 October 2024](2024-10-16-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
+| [4 October 2024](2024-10-04-ParsifalSC.html) | Parsifal SC <br> Nova24TV | 2.4% | N/A | N/A | N/A | N/A |
 | [30 September–3 October 2024](2024-10-03-Mediana.html) | Mediana <br> Delo | 2.8% | N/A | N/A | N/A | N/A |
 | [16–19 September 2024](2024-09-19-Mediana.html) | Mediana <br> POP TV | 3.9% | N/A | N/A | N/A | N/A |
 | [9–11 September 2024](2024-09-11-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
-| [2–5 September 2024](2024-09-05-Mediana.html) | Mediana <br> Delo | 2.9% | N/A | N/A | N/A | N/A |
-| [20–22 August 2024](2024-08-22-Mediana.html) | Mediana <br> POP TV | 2.6% | N/A | N/A | N/A | N/A |
+| [2–5 September 2024](2024-09-05-Mediana.html) | Mediana <br> Delo | 2.8% | N/A | N/A | N/A | N/A |
+| [20–22 August 2024](2024-08-22-Mediana.html) | Mediana <br> POP TV | 2.7% | N/A | N/A | N/A | N/A |
 | [12–14 August 2024](2024-08-14-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
-| [5–8 August 2024](2024-08-08-Mediana.html) | Mediana <br> Delo | 4.6% | N/A | N/A | N/A | N/A |
-| [22–25 July 2024](2024-07-25-Mediana.html) | Mediana <br> POP TV | 3.7% | N/A | N/A | N/A | N/A |
+| [5–8 August 2024](2024-08-08-Mediana.html) | Mediana <br> Delo | 4.4% | N/A | N/A | N/A | N/A |
+| [22–25 July 2024](2024-07-25-Mediana.html) | Mediana <br> POP TV | 3.6% | N/A | N/A | N/A | N/A |
 | [15–17 July 2024](2024-07-17-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
-| [2–4 July 2024](2024-07-04-Mediana.html) | Mediana <br> Delo | 3.2% | N/A | N/A | N/A | N/A |
+| [2–4 July 2024](2024-07-04-Mediana.html) | Mediana <br> Delo | 3.1% | N/A | N/A | N/A | N/A |
 | [18–20 June 2024](2024-06-20-Mediana.html) | Mediana <br> POP TV | 2.4% | N/A | N/A | N/A | N/A |
 | [17–19 June 2024](2024-06-19-Ninamedia.html) | Ninamedia <br> Dnevnik | 0.0% | N/A | N/A | N/A | N/A |
 
@@ -168,13 +170,12 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 11% | 100% |  |
-| 1.5–2.5% | 42% | 89% | Median |
-| 2.5–3.5% | 21% | 47% |  |
-| 3.5–4.5% | 16% | 26% |  |
-| 4.5–5.5% | 8% | 10% |  |
-| 5.5–6.5% | 2% | 2% |  |
-| 6.5–7.5% | 0.2% | 0.2% |  |
-| 7.5–8.5% | 0% | 0% |  |
+| 1.5–2.5% | 49% | 89% | Median |
+| 2.5–3.5% | 31% | 40% |  |
+| 3.5–4.5% | 8% | 9% |  |
+| 4.5–5.5% | 1.0% | 1.1% |  |
+| 5.5–6.5% | 0.1% | 0.1% |  |
+| 6.5–7.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -186,6 +187,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [1–20 November 2026](2026-11-20-IJEK.html) | IJEK <br> Utrip Družbe | 0 | 0 | 0 | 0 | 0 |
 | [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 0 | 0 | 0 | 0 | 0 |
 | [16–18 November 2026](2026-11-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 0 | 0 | 0 | 0 | 0 |
 | [5–8 November 2026](2026-11-08-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
@@ -322,6 +324,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [4–7 November 2024](2024-11-07-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [21–24 October 2024](2024-10-24-Mediana.html) | Mediana <br> POP TV |  |  |  |  |  |
 | [14–16 October 2024](2024-10-16-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
+| [4 October 2024](2024-10-04-ParsifalSC.html) | Parsifal SC <br> Nova24TV |  |  |  |  |  |
 | [30 September–3 October 2024](2024-10-03-Mediana.html) | Mediana <br> Delo |  |  |  |  |  |
 | [16–19 September 2024](2024-09-19-Mediana.html) | Mediana <br> POP TV |  |  |  |  |  |
 | [9–11 September 2024](2024-09-11-Ninamedia.html) | Ninamedia <br> Dnevnik |  |  |  |  |  |
@@ -343,8 +346,6 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.9% | 100% | Last Result, Median |
-| 1 | 0.1% | 0.1% |  |
-| 2 | 0% | 0% |  |
+| 0 | 100% | 100% | Last Result, Median |
 
 
