@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 2.1% | 1.0–3.9% | 0.8–4.3% | 0.7–4.6% | 0.5–5.2% |
+| N/A | [Poll Average](average.html) | 2.8% | 1.0–4.1% | 0.8–4.4% | 0.7–4.7% | 0.5–5.3% |
+| [1–14 December 2026](2026-12-14-IJEK.html) | IJEK <br> Utrip Družbe | 3.0% | 2.3–4.1% | 2.1–4.4% | 1.9–4.6% | 1.6–5.2% |
 | [7–10 December 2026](2026-12-10-Mediana.html) | Mediana <br> Delo | 1.1% | 0.8–1.8% | 0.7–2.0% | 0.6–2.2% | 0.4–2.6% |
 | [1–20 November 2026](2026-11-20-IJEK.html) | IJEK <br> Utrip Družbe | 1.9% | 1.3–2.9% | 1.2–3.1% | 1.1–3.4% | 0.9–3.9% |
 | [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 2.1% | 1.5–3.0% | 1.3–3.3% | 1.2–3.6% | 1.0–4.1% |
@@ -170,12 +171,12 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0.6% | 100% | Last Result |
-| 0.5–1.5% | 32% | 99.4% |  |
-| 1.5–2.5% | 30% | 68% | Median |
-| 2.5–3.5% | 22% | 38% |  |
-| 3.5–4.5% | 14% | 16% |  |
-| 4.5–5.5% | 3% | 3% |  |
-| 5.5–6.5% | 0.2% | 0.2% |  |
+| 0.5–1.5% | 25% | 99.4% |  |
+| 1.5–2.5% | 16% | 74% |  |
+| 2.5–3.5% | 34% | 58% | Median |
+| 3.5–4.5% | 21% | 25% |  |
+| 4.5–5.5% | 4% | 4% |  |
+| 5.5–6.5% | 0.2% | 0.3% |  |
 | 6.5–7.5% | 0% | 0% |  |
 
 
@@ -188,6 +189,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [1–14 December 2026](2026-12-14-IJEK.html) | IJEK <br> Utrip Družbe | 0 | 0 | 0 | 0 | 0 |
 | [7–10 December 2026](2026-12-10-Mediana.html) | Mediana <br> Delo | 0 | 0 | 0 | 0 | 0 |
 | [1–20 November 2026](2026-11-20-IJEK.html) | IJEK <br> Utrip Družbe | 0 | 0 | 0 | 0 | 0 |
 | [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 0 | 0 | 0 | 0 | 0 |

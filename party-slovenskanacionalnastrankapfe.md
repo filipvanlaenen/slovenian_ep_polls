@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3.2% | 0.8–4.8% | 0.6–5.2% | 0.5–5.6% | 0.4–6.3% |
+| N/A | [Poll Average](average.html) | 3.0% | 0.8–4.2% | 0.6–4.6% | 0.5–4.9% | 0.4–5.5% |
+| [1–14 December 2026](2026-12-14-IJEK.html) | IJEK <br> Utrip Družbe | 3.5% | 2.7–4.6% | 2.5–4.9% | 2.3–5.2% | 2.0–5.8% |
 | [7–10 December 2026](2026-12-10-Mediana.html) | Mediana <br> Delo | 3.2% | 2.5–4.3% | 2.3–4.6% | 2.2–4.8% | 1.9–5.4% |
 | [1–20 November 2026](2026-11-20-IJEK.html) | IJEK <br> Utrip Družbe | 4.1% | 3.2–5.4% | 3.0–5.8% | 2.8–6.1% | 2.4–6.8% |
 | [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 2.9% | 2.2–4.0% | 2.0–4.4% | 1.8–4.6% | 1.5–5.2% |
@@ -42,7 +43,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [21–23 April 2026](2026-04-23-Mediana.html) | Mediana <br> POP | 2.8% | N/A | N/A | N/A | N/A |
 | [13–15 April 2026](2026-04-15-Ninamedia.html) | Ninamedia <br> Dnevnik | 2.9% | N/A | N/A | N/A | N/A |
 | [1–10 April 2026](2026-04-10-IJEK.html) | IJEK <br> Utrip Družbe | 1.8% | N/A | N/A | N/A | N/A |
-| [7–9 April 2026](2026-04-09-Mediana.html) | Mediana <br> Delo | 3.6% | N/A | N/A | N/A | N/A |
+| [7–9 April 2026](2026-04-09-Mediana.html) | Mediana <br> Delo | 3.4% | N/A | N/A | N/A | N/A |
 | [18–20 March 2026](2026-03-20-Valicon.html) | Valicon <br> TSmedia | 2.5% | N/A | N/A | N/A | N/A |
 | [18–20 March 2026](2026-03-20-Ninamedia.html) | Ninamedia <br> Dnevnik | 2.2% | N/A | N/A | N/A | N/A |
 | [16–18 March 2026](2026-03-18-Ninamedia.html) | Ninamedia <br> Dnevnik | 2.1% | N/A | N/A | N/A | N/A |
@@ -171,13 +172,12 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 3% | 100% | Last Result |
 | 0.5–1.5% | 27% | 97% |  |
-| 1.5–2.5% | 6% | 69% |  |
-| 2.5–3.5% | 24% | 63% | Median |
-| 3.5–4.5% | 26% | 40% |  |
-| 4.5–5.5% | 11% | 14% |  |
-| 5.5–6.5% | 2% | 3% |  |
-| 6.5–7.5% | 0.3% | 0.3% |  |
-| 7.5–8.5% | 0% | 0% |  |
+| 1.5–2.5% | 8% | 69% |  |
+| 2.5–3.5% | 32% | 61% | Median |
+| 3.5–4.5% | 24% | 30% |  |
+| 4.5–5.5% | 5% | 5% |  |
+| 5.5–6.5% | 0.4% | 0.4% |  |
+| 6.5–7.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -189,6 +189,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [1–14 December 2026](2026-12-14-IJEK.html) | IJEK <br> Utrip Družbe | 0 | 0 | 0 | 0 | 0 |
 | [7–10 December 2026](2026-12-10-Mediana.html) | Mediana <br> Delo | 0 | 0 | 0 | 0 | 0 |
 | [1–20 November 2026](2026-11-20-IJEK.html) | IJEK <br> Utrip Družbe | 0 | 0 | 0 | 0 | 0 |
 | [16–19 November 2026](2026-11-19-Mediana.html) | Mediana <br> POP TV | 0 | 0 | 0 | 0 | 0 |
@@ -349,8 +350,6 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.9% | 100% | Last Result, Median |
-| 1 | 0.1% | 0.1% |  |
-| 2 | 0% | 0% |  |
+| 0 | 100% | 100% | Last Result, Median |
 
 
